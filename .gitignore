@@ -1,0 +1,10 @@
+# Local build artifacts and all personal match/auth data
+data/
+*.exe
+*.sqlite*
+*.jsonl
+*.log
+*.csv
+.env
+*.token
+*.zip
